@@ -1,0 +1,16 @@
+node_modules
+web/node_modules
+.env
+.env.*
+!.env.example
+dist
+web/dist
+build/
+/data/
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/

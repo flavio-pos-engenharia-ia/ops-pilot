@@ -1,0 +1,163 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "slug": "api-gateway",
+      "name": "API Gateway",
+      "tier": "tier-1"
+    },
+    {
+      "id": 2,
+      "slug": "checkout",
+      "name": "Checkout",
+      "tier": "tier-1"
+    },
+    {
+      "id": 3,
+      "slug": "payments",
+      "name": "Payments",
+      "tier": "tier-1"
+    },
+    {
+      "id": 4,
+      "slug": "inventory",
+      "name": "Inventory",
+      "tier": "tier-2"
+    },
+    {
+      "id": 5,
+      "slug": "notifications",
+      "name": "Notifications",
+      "tier": "tier-2"
+    }
+  ],
+  "alerts": [
+    {
+      "id": 1,
+      "serviceId": 1,
+      "seedKey": "api-gateway-5xx",
+      "status": "firing",
+      "severity": "critical",
+      "title": "Elevated HTTP 5xx rate"
+    },
+    {
+      "id": 2,
+      "serviceId": 2,
+      "seedKey": "checkout-latency",
+      "status": "firing",
+      "severity": "high",
+      "title": "Checkout latency above threshold"
+    },
+    {
+      "id": 3,
+      "serviceId": 3,
+      "seedKey": "payments-declines",
+      "status": "firing",
+      "severity": "critical",
+      "title": "Payment decline rate increased"
+    },
+    {
+      "id": 4,
+      "serviceId": 4,
+      "seedKey": "inventory-sync",
+      "status": "resolved",
+      "severity": "medium",
+      "title": "Inventory synchronization delayed"
+    },
+    {
+      "id": 5,
+      "serviceId": 5,
+      "seedKey": "notifications-queue",
+      "status": "resolved",
+      "severity": "low",
+      "title": "Notification queue backlog"
+    },
+    {
+      "id": 6,
+      "serviceId": 2,
+      "seedKey": "checkout-provider",
+      "status": "resolved",
+      "severity": "high",
+      "title": "Checkout provider timeout"
+    }
+  ],
+  "incidents": [
+    {
+      "id": 1,
+      "serviceId": 3,
+      "title": "Payment decline rate increased",
+      "severity": "sev2",
+      "status": "open",
+      "createdAt": "2026-11-29T00:00:35.625Z",
+      "resolvedAt": null
+    },
+    {
+      "id": 2,
+      "serviceId": 2,
+      "title": "SEV2 - Checkout",
+      "severity": "SEV2",
+      "status": "resolved",
+      "createdAt": "2026-11-29T00:10:15.465Z",
+      "resolvedAt": "2026-11-29T00:12:41.789Z"
+    },
+    {
+      "id": 3,
+      "serviceId": 3,
+      "title": "SEV2 - Payments",
+      "severity": "SEV2",
+      "status": "open",
+      "createdAt": "2026-11-29T00:13:40.691Z",
+      "resolvedAt": null
+    },
+    {
+      "id": 4,
+      "serviceId": 2,
+      "title": "Sev2 - Checkout",
+      "severity": "sev2",
+      "status": "resolved",
+      "createdAt": "2026-11-29T00:31:44.466Z",
+      "resolvedAt": "2026-11-29T00:32:57.463Z"
+    },
+    {
+      "id": 5,
+      "serviceId": 3,
+      "title": "Sev2 - Payments",
+      "severity": "sev2",
+      "status": "open",
+      "createdAt": "2026-11-29T00:31:51.959Z",
+      "resolvedAt": null
+    },
+    {
+      "id": 6,
+      "serviceId": 1,
+      "title": "Sev2 - Api Gateway",
+      "severity": "sev2",
+      "status": "open",
+      "createdAt": "2026-11-29T00:32:14.584Z",
+      "resolvedAt": null
+    },
+    {
+      "id": 7,
+      "serviceId": 2,
+      "title": "Checkout issue",
+      "severity": "sev2",
+      "status": "open",
+      "createdAt": "2026-11-30T03:26:10.456Z",
+      "resolvedAt": null
+    }
+  ],
+  "runbooks": [
+    {
+      "serviceSlug": "checkout",
+      "content": "Fixture de demonstração: valide a saúde do checkout e escale conforme o procedimento aprovado."
+    },
+    {
+      "serviceSlug": "payments",
+      "content": "Fixture de demonstração: valide a saúde de pagamentos e escale conforme o procedimento aprovado."
+    },
+    {
+      "serviceSlug": "auth",
+      "content": "Fixture de demonstração: valide a saúde de autenticação e escale conforme o procedimento aprovado."
+    }
+  ]
+}
